@@ -1,0 +1,65 @@
+{
+  "config": {
+    "mode": "llm",
+    "strategies": [
+      "S0"
+    ],
+    "rho_bars": [
+      0.5
+    ],
+    "seeds": [
+      0
+    ],
+    "n_agents": 5,
+    "T": 1
+  },
+  "runs": [
+    {
+      "strategy": "S0",
+      "rho_bar": 0.5,
+      "seed": 0,
+      "D": 0.3521410031526743,
+      "A": 0.4,
+      "U": 0.47748006391235737,
+      "O": 0.0,
+      "visit_counts": {
+        "dazaifu": 0,
+        "fukuoka_tower": 0,
+        "canal_city": 2,
+        "hakata_station": 1,
+        "kushida": 2,
+        "ohori_park": 0,
+        "nagahama": 0,
+        "kawabata": 0,
+        "aburayama": 0,
+        "nishijin": 0,
+        "namihanouyu": 0,
+        "shofukuji": 0,
+        "fukuoka_castle": 0,
+        "momochi_beach": 0,
+        "uminonakamichi": 0,
+        "yanagibashi": 0,
+        "tochoji": 0,
+        "hakozaki": 0,
+        "minato_park": 0,
+        "tenjin_chika": 0
+      },
+      "total_decisions": 5,
+      "accept_count": 2
+    }
+  ],
+  "aggregated": {
+    "0.5": {
+      "S0": {
+        "D": 0.3521410031526743,
+        "A": 0.4,
+        "U": 0.47748006391235737,
+        "O": 0.0,
+        "D_std": 0.0,
+        "U_std": 0.0
+      },
+      "M": 0.0
+    }
+  },
+  "total_time_sec": 6.609505891799927
+}
